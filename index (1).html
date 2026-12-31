@@ -1,0 +1,15 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Upacreek RP</title><link rel="icon" href="icon.png"><link rel="stylesheet" href="style.css">
+<header><img src="logo.png" alt="Upacreek" style="margin-right:auto"><a href="#start">Как начать</a><a href="/donate/">Донат</a><a href="https://forum.upacreek.space">Форум</a></header>
+<main>
+<section class="big"><img class="hero" src="news.jpg" alt="Открытие сервера Upacreek Alta 31 января в 20:00 МСК">
+<h1>Открытие сервера Alta — 31 января 2027, 20:00 МСК</h1><div id="left"></div>
+<a class="btn" href="#start">Начать играть</a><a class="btn" href="https://forum.upacreek.space/#register">Регистрация на форуме</a></section>
+<h2 id="start">Как начать</h2><div class="cards"><p><b>1. Аккаунт</b><br>Зарегистрируйтесь на форуме.</p><p><b>2. Правила</b><br>Прочитайте правила серверов.</p><p><b>3. Игра</b><br>Заходите на Alta в день открытия.</p></div>
+</main>
+<script>
+const open_=new Date('2027-01-31T20:00:00+03:00');
+function tick(){let s=Math.max(0,Math.floor((open_-Date.now())/1000));
+document.getElementById('left').textContent=s?`До открытия: ${s/86400|0} д ${s/3600%24|0} ч ${s/60%60|0} мин ${s%60} с`:'Сервер открыт'}
+tick();setInterval(tick,1000);
+</script></html>
